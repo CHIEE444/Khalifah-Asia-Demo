@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Khalifah Asia Bekasi</title>
+    <link rel="icon" type="image/png" href="icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Montserrat", sans-serif;
+      }
+
+      body {
+        background: #f7f3ec;
+        color: #3b2a20;
+        line-height: 1.7;
+      }
+
+      /* ===== HEADER ===== */
+      header {
+        background: #fff;
+        border-bottom: 1px solid #eee;
+      }
+
+      .navbar {
+        max-width: 1200px;
+        margin: auto;
+        padding: 14px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .nav-logo img {
+        height: 65px;
+      }
+
+      .nav-menu {
+        list-style: none;
+        display: flex;
+        gap: 28px;
+      }
+
+      .nav-menu a {
+        text-decoration: none;
+        color: #4b2e1f;
+        font-weight: 600;
+      }
+
+      /* ===== HERO ===== */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(90deg, #000 0%, #2f1b0f 40%, #4b2e1f 100%);
+        padding: 120px 24px;
+      }
+
+      /* ===== LENGKUNGAN ISI KABAH ===== */
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: -15%;
+        left: -20%;
+        width: 70%;
+        height: 140%;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+          url("kabah.png") center/cover no-repeat;
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      /* garis emas lengkung */
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: -15%;
+        left: -20%;
+        width: 70%;
+        height: 140%;
+        border-radius: 50%;
+        box-shadow: inset 0 0 0 14px #c9a24d;
+        opacity: 0.9;
+        z-index: 2;
+      }
+
+      .hero-inner {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+        align-items: center;
+        position: relative;
+        z-index: 3;
+      }
+
+      .hero-left h1 {
+        color: #fff;
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: 18px;
+      }
+
+      .hero-left p {
+        color: #f1e8db;
+        margin-bottom: 30px;
+        max-width: 520px;
+      }
+
+      .hero-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #e5c27a, #c9a24d);
+        color: #4b2e1f;
+        padding: 15px 38px;
+        border-radius: 40px;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+        transition: 0.3s;
+      }
+
+      .hero-btn:hover {
+        transform: translateY(-3px);
+      }
+
+      /* kanan */
+      .hero-right {
+        background: rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(3px);
+        padding: 36px;
+        border-left: 5px solid #c9a24d;
+      }
+
+      .hero-right h2 {
+        color: #fff;
+        font-size: 2.1rem;
+        margin-bottom: 14px;
+      }
+
+      .hero-right p {
+        color: #e6dccd;
+        font-size: 0.95rem;
+      }
+
+      /* ===== SECTION ===== */
+      .section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 90px 24px;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 2.2rem;
+        font-weight: 800;
+        color: #4b2e1f;
+        margin-bottom: 14px;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 50px;
+        color: #6b4226;
+      }
+
+      /* ===== BENEFIT ===== */
+      .benefit-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 26px;
+      }
+
+      .benefit-card {
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+      }
+
+      .benefit-card h3 {
+        color: #6b4226;
+        margin-bottom: 12px;
+      }
+
+      .benefit-card.highlight {
+        background: linear-gradient(145deg, #6b4226, #4b2e1f);
+        color: #f7f3ec;
+      }
+
+      .benefit-card.highlight h3 {
+        color: #c9a24d;
+      }
+
+      .benefit-card.highlight span {
+        color: #c9a24d;
+        font-weight: 700;
+      }
+
+      /* ===== CTA ===== */
+      .cta {
+        background: #4b2e1f;
+        color: #fff;
+        text-align: center;
+        padding: 80px 24px;
+      }
+
+      .cta h2 {
+        font-size: 2.3rem;
+        margin-bottom: 16px;
+      }
+
+      .cta p {
+        max-width: 680px;
+        margin: 0 auto 30px;
+        color: #e9dfd3;
+      }
+
+      .cta a {
+        display: inline-block;
+        background: #c9a24d;
+        color: #4b2e1f;
+        padding: 16px 44px;
+        border-radius: 40px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      /* ===== FOOTER ===== */
+      footer {
+        background: #3b2418;
+        color: #e9dfd3;
+        text-align: center;
+        padding: 26px 16px;
+        font-size: 0.9rem;
+      }
+
+      footer span {
+        color: #c9a24d;
+        font-weight: 600;
+      }
+
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 900px) {
+        .hero-inner {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-left h1 {
+          font-size: 2.3rem;
+        }
+
+        .hero::before,
+        .hero::after {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="nav-logo">
+          <img src="Khalifah Bekasi.png" alt="Khalifah Asia Bekasi" />
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="https://wa.me/62817843531">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h1>Daftar Sekarang</h1>
+          <p>
+            Bergabung bersama Khalifah Asia Bekasi dan ambil peran dalam program
+            kemitraan umroh yang dikelola secara amanah, profesional, dan
+            berkelanjutan.
+          </p>
+          <a href="#benefit" class="hero-btn">Lihat Selengkapnya</a>
+        </div>
+
+        <div class="hero-right">
+          <h2>Agent Khalifah</h2>
+          <p>
+            Program kemitraan resmi yang dirancang untuk memberikan kesempatan
+            kepada individu dalam pengembangan jaringan Khalifah secara
+            terstruktur, transparan, dan berorientasi pada keberkahan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benefit">
+      <h2 class="section-title">Benefit Agent Khalifah</h2>
+      <p class="section-subtitle">
+        Program kemitraan yang memberikan nilai jangka panjang, pertumbuhan, dan
+        manfaat nyata bagi setiap agent.
+      </p>
+
+      <div class="benefit-grid">
+        <div class="benefit-card">
+          <h3>Peran Resmi</h3>
+          <p>
+            Menjadi bagian dari jaringan resmi Khalifah Asia Bekasi dengan peran
+            dan tanggung jawab yang jelas.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <h3>Sistem Profesional</h3>
+          <p>
+            Didukung sistem kerja yang transparan, terukur, dan pendampingan
+            berkelanjutan.
+          </p>
+        </div>
+
+        <div class="benefit-card highlight">
+          <h3>Keuntungan Program</h3>
+          <p>
+            Agent berhak memperoleh
+            <span>komisi dari aktivitas program</span>, peluang penghasilan yang
+            berkembang, serta <span>reward perjalanan umroh</span>
+            sesuai ketentuan yang berlaku.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Siap Menjadi Bagian dari Agent Khalifah?</h2>
+      <p>
+        Bangun peran, kontribusi, dan manfaat bersama Khalifah Asia Bekasi dalam
+        program umroh yang amanah.
+      </p>
+      <a
+        href="https://wa.me/+62817843531?text=Saya%20tertarik%20menjadi%20Agen%20Khalifah."
+        class="cta-btn-small"
+        target="_blank"
+        >Daftar Sekarang</a
+      >
+    </section>
+
+    <footer>
+      <p>&copy; 2026 <span>Khalifah Asia Bekasi</span>. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
